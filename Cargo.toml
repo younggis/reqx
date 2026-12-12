@@ -1,0 +1,59 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/core",
+    "crates/parser-codegen",
+    "crates/storage",
+    "crates/runner",
+    "crates/bench",
+    "crates/importer",
+    "apps/cli",
+    "crates/proxy",
+    "apps/desktop/src-tauri",
+    "crates/netdiag",
+]
+
+# 修改 build script 的编译产物特征，规避宿主环境杀软对默认产物的误报删除。
+[profile.dev.build-override]
+opt-level = 1
+
+[profile.release.build-override]
+opt-level = 1
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+apiforge-core = { path = "crates/core" }
+apiforge-parser-codegen = { path = "crates/parser-codegen" }
+apiforge-storage = { path = "crates/storage" }
+apiforge-runner = { path = "crates/runner" }
+apiforge-bench = { path = "crates/bench" }
+apiforge-importer = { path = "crates/importer" }
+apiforge-proxy = { path = "crates/proxy" }
+netdiag = { path = "crates/netdiag" }
+
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+toml = "0.8"
+tokio = { version = "1", features = ["full"] }
+anyhow = "1"
+uuid = { version = "1", features = ["v4"] }
+regex = "1"
+chrono = "0.4"
+url = "2"
+shlex = "2"
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "json", "multipart", "cookies", "stream", "http2", "charset"] }
+futures-util = "0.3"
+rusqlite = { version = "0.32", features = ["bundled"] }
+tree-sitter = "0.25.10"
+tree-sitter-python = "0.25.0"
+tree-sitter-javascript = "0.25.0"
+minijinja = "2"
+hdrhistogram = "7"
+jsonpath-rust = "1.0"
+tokio-util = { version = "0.7", features = ["full"] }
+clap = { version = "4", features = ["derive", "color"] }

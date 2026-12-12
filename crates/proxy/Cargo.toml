@@ -1,0 +1,20 @@
+[package]
+name = "apiforge-proxy"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+apiforge-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+tokio.workspace = true
+uuid.workspace = true
+chrono.workspace = true
+hudsucker = "0.25"
+http = "1"
+http-body-util = "0.1"
+sysproxy = "0.3"
+ctrlc = "3"
+reqwest.workspace = true

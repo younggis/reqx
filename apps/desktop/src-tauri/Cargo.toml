@@ -1,0 +1,34 @@
+[package]
+name = "apiforge-desktop"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "apiforge_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[[bin]]
+name = "apiforge-desktop"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+apiforge-core.workspace = true
+apiforge-parser-codegen.workspace = true
+apiforge-storage.workspace = true
+apiforge-runner.workspace = true
+apiforge-bench.workspace = true
+apiforge-proxy.workspace = true
+apiforge-importer.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true
+uuid.workspace = true
+netdiag.workspace = true

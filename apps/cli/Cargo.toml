@@ -1,0 +1,23 @@
+[package]
+name = "apiforge-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "apiforge"
+path = "src/main.rs"
+
+[dependencies]
+apiforge-core.workspace = true
+apiforge-runner.workspace = true
+apiforge-bench.workspace = true
+apiforge-storage.workspace = true
+apiforge-importer.workspace = true
+apiforge-parser-codegen.workspace = true
+anyhow.workspace = true
+serde_json.workspace = true
+toml.workspace = true
+tokio.workspace = true
+clap.workspace = true
+netdiag.workspace = true

@@ -1,0 +1,18 @@
+[package]
+name = "apiforge-runner"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+apiforge-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true
+anyhow.workspace = true
+jsonpath-rust.workspace = true
+regex.workspace = true
+chrono.workspace = true
+uuid.workspace = true
+jsonschema = "0.65"

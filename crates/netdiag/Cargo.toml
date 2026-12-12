@@ -1,0 +1,29 @@
+[package]
+name = "netdiag"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+apiforge-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true
+chrono.workspace = true
+regex.workspace = true
+url.workspace = true
+reqwest.workspace = true
+uuid.workspace = true
+ipnetwork = "0.21"
+surge-ping = "0.9"
+hickory-resolver = { version = "0.26", features = ["tokio"] }
+tokio-rustls = "0.26"
+rustls = { version = "0.23", features = ["ring"] }
+webpki-roots = "0.26"
+x509-parser = "0.18"
+if-addrs = "0.14"
+netstat2 = "0.11"
+sysinfo = "0.35"
+axum = "0.8"
